@@ -3,7 +3,7 @@
 
 # 4 Contour-Ordered Green Functions 径路順序Green関数
 
-## 4.1 General Remarks
+## 4.1 General Remarks 総説
 
 平衡状態のGreen関数に対する摂動論を構築する上での中心的量は，S行列S(∞, -∞)，すなわち十分遠い過去から十分遠い未来への時間発展演算子である．
 しかし，非平衡状態においては系が，漸近的に長い時間で始状態に戻る保証はどこにもないので，S(∞, -∞)を用いることは避けるべきである．
@@ -16,4 +16,4 @@
 
 [観測量の期待値の定義問題](https://github.com/serendipity3/NEGF/issues/2) #issue
 
-## 4.2 Two Transformations
+## 4.2 Two Transformations ２つの変換
