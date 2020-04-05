@@ -17,3 +17,5 @@
 [観測量の期待値の定義問題](https://github.com/serendipity3/NEGF/issues/2) #issue
 
 ## 4.2 Two Transformations ２つの変換
+
+経路に沿った時間発展と経路順序演算子の導入して，観測量の期待値をそれらを使って書き換える．
