@@ -41,6 +41,8 @@ Kamenevあたりが細かく書いていた気がする．
 ここではgreater/lesserの他に，先進/遅延Green関数を用いることにする．
 これらも完全に独立な関数ではなくて， (greater) - (lesser) = (retarded) - (advanced)という関係がある．
 
-また，肝心の計算(4.22)→(4.24)が端折られているので， J. Rammer: Rev. Mod. Phys. 63, 781 (1991) を確認しないといけない．（まだしていない）
+また，肝心の計算(4.22)→(4.24)が端折られているので， J. Rammer: Rev. Mod. Phys. 63, 781 (1991) を確認しないといけない．
+
+[計算(4.22)→(4.24)](https://github.com/serendipity3/NEGF/issues/4) #issue
 
 ## 4.3 Analytic Continuation 解析接続
