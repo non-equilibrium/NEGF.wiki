@@ -36,7 +36,7 @@ Kamenevあたりが細かく書いていた気がする．
 そのために自由度の選び方に任意性があり，幾つかの流儀があるらしい．
 まとめられたらまとめておきたい．
 
-[どのGreen関数を使うかの流儀が本によって異なりそうなのでまとめておきたい]() #issue
+[どのGreen関数を使うかの流儀が本によって異なりそうなのでまとめておきたい](https://github.com/serendipity3/NEGF/issues/3) #issue
 
 ここではgreater/lesserの他に，先進/遅延Green関数を用いることにする．
 これらも完全に独立な関数ではなくて， (greater) - (lesser) = (retarded) - (advanced)という関係がある．
