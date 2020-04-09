@@ -3,6 +3,8 @@
 
 まとめたもの：[PDF](https://github.com/serendipity3/NEGF/blob/master/Haug-Jauho.pdf)
 
+以下は感想兼疑問箇所洗い出し．
+
 # 4 Contour-Ordered Green Functions 径路順序Green関数
 
 ## 4.1 General Remarks 総説
