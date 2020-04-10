@@ -48,3 +48,20 @@ Kamenevあたりが細かく書いていた気がする．
 [計算(4.22)→(4.24)](https://github.com/serendipity3/NEGF/issues/4) #issue
 
 ## 4.3 Analytic Continuation 解析接続
+
+(4.24)で形式的には解けているけど，経路上の積分そのままでは計算を行うとき困ってしまう．
+そこで実時間の積分に書き換えることを考える．
+この書き換えは「解析接続」と呼ばれているらしい．
+（数学における解析接続とは意味合いが異なりそうに思えるが，どうなんだろう．）
+この解析接続にも多くの異なる定式化が存在するらしい．
+ここではLangrethによるKadanoff-Baymの方法を採用する．
+
+"As shown in Sect. 4.3"とあるけど，これは4.2の間違いだと思われる．
+
+Langrethの定理．
+
+(4.29)は，やはり経路の取り方と実時間との対応が不明確な書き方になっているように思う．
+たとえば，"
+Here, in appending the sign < to the function B in the first term, we made use of the fact that as long as the integration variable τ is confined on the contour C1 it is less than (in the contour sense) t1′."と書かれているが，そういう意味では<は定義されていないのではないか？というかそもそも自己エネルギーのlesserとか定義してない．
+
+逆に，Langreth則によって<, >, R, Aを導入するというふうに見ることもできる？
