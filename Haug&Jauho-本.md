@@ -65,3 +65,7 @@ Langrethの定理．
 Here, in appending the sign < to the function B in the first term, we made use of the fact that as long as the integration variable τ is confined on the contour C1 it is less than (in the contour sense) t1′."と書かれているが，そういう意味では<は定義されていないのではないか？というかそもそも自己エネルギーのlesserとか定義してない．
 
 逆に，Langreth則によって<, >, R, Aを導入するというふうに見ることもできる？
+
+まとめノートの(4.34)あたりの文章の流れが元と少し変わってしまった．
+
+# 5. Basic Quantum Kinetic Equations 基礎量子運動学的方程式
