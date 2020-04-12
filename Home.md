@@ -9,3 +9,4 @@ Haug&Jauho, "Quantum Kinetics in Transport and Optics of Semiconductors" (Spring
 + [Springer](https://link.springer.com/book/10.1007/978-3-540-73564-9)
 + [Amazon.jp](https://www.amazon.co.jp/gp/product/3540735615/ref=ox_sc_act_title_2?smid=A2OK12JVE8JV2F&psc=1)
 + [日本物理学会誌での書評](https://doi.org/10.11316/butsuri1946.54.5.375_1)
++ [個人的まとめノート](https://github.com/serendipity3/NEGF/blob/master/Haug-Jauho.pdf)
