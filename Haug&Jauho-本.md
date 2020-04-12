@@ -69,3 +69,19 @@ Here, in appending the sign < to the function B in the first term, we made use o
 まとめノートの(4.34)あたりの文章の流れが元と少し変わってしまった．
 
 # 5. Basic Quantum Kinetic Equations 基礎量子運動学的方程式
+
+## 5.1 Introductory Remarks 序論
+
+基礎量子運動学的方程式の導出にはKadanoff-Baymの方法とKeldyshの方法がある．
+この二つは等価である．
+5.2と5.3においてそれらについて議論する．
+
+## 5.2 The Kadanoff–Baym Formulation Kadanoff-Baymの定式化
+G = (G^R + G^A) / 2 とかを導入したりしたけどこれはどういう意味だろう？
+
+GKB方程式の大雑把な導出をまとめると，
+1.lesser成分に対する右Dysonと左Dyson方程式の差分をとる．
+2.R/Aについて対称と反対称に分離して整理する．
+3.スペクトル関数と自己エネルギーの虚部を導入する．
+という手順になる．
+
