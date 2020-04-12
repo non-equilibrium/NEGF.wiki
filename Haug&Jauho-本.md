@@ -76,6 +76,8 @@ Here, in appending the sign < to the function B in the first term, we made use o
 この二つは等価である．
 5.2と5.3においてそれらについて議論する．
 
+疑問：[なぜgreater/lesser成分を計算するの？](https://github.com/serendipity3/NEGF/issues/5) #issue
+
 ## 5.2 The Kadanoff–Baym Formulation Kadanoff-Baymの定式化
 G = (G^R + G^A) / 2 とかを導入したりしたけどこれはどういう意味だろう？
 
