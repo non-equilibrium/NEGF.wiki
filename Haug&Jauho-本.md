@@ -78,7 +78,7 @@ Here, in appending the sign < to the function B in the first term, we made use o
 
 疑問：[なぜgreater/lesser成分を計算するの？](https://github.com/serendipity3/NEGF/issues/5) #issue
 
-## 5.2 The Kadanoff–Baym Formulation Kadanoff-Baymの定式化
+## 5.2 The Kadanoff–Baym Formulation Kadanoff-Baym形式
 G = (G^R + G^A) / 2 とかを導入したりしたけどこれはどういう意味だろう？
 
 GKB方程式の大雑把な導出をまとめると，
@@ -87,3 +87,10 @@ GKB方程式の大雑把な導出をまとめると，
 3.スペクトル関数と自己エネルギーの虚部を導入する．
 という手順になる．
 
+## 5.3 Keldysh Formulation Keldysh形式
+
+lesserに対するDyson方程式を逐次代入して書き換えただけ．
+すごくサラッと書かれている．
+それだけLangreth則が強力ということなのだろうか．
+
+ざっくり言うと「Kadanoff-Baym形式（＝微分方程式）＋ 境界条件 ＝ Keldysh形式」という関係．
