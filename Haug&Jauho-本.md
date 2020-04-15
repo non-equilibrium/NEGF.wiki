@@ -93,7 +93,8 @@ lesserに対するDyson方程式を逐次代入して書き換えただけ．
 すごくサラッと書かれている．
 それだけLangreth則が強力ということなのだろうか．
 
-ざっくり言うと「Kadanoff-Baym形式（＝微分方程式）＋ 境界条件 ＝ Keldysh形式」という関係．
+ざっくり言うと「Kadanoff-Baym形式（＝微分方程式）＋ 境界条件 ＝ Keldysh形式 （＝微分積分方程式）」という関係．
+どちらを選ぶかは問題設定次第．
 
 # 6 Boltzmann Limit; Boltzmann極限
 
