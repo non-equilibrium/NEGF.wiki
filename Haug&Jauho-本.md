@@ -5,9 +5,9 @@
 
 以下は感想兼疑問箇所洗い出し．
 
-# 4 Contour-Ordered Green Functions 径路順序Green関数
+# 4 Contour-Ordered Green Functions; 径路順序Green関数
 
-## 4.1 General Remarks 総説
+## 4.1 General Remarks; 総説
 
 「平衡状態のGreen関数に対する摂動論を構築する上での中心的量は，S行列S(∞, -∞)，すなわち十分遠い過去から十分遠い未来への時間発展演算子である．
 しかし，非平衡状態においては系が，漸近的に長い時間で始状態に戻る保証はどこにもないので，S(∞, -∞)を用いることは避けるべきである．」
@@ -20,7 +20,7 @@
 
 [観測量の期待値の定義問題](https://github.com/serendipity3/NEGF/issues/2) #issue
 
-## 4.2 Two Transformations ２つの変換
+## 4.2 Two Transformations; ２つの変換
 
 経路に沿った時間発展と経路順序演算子の導入して，観測量の期待値をそれらを使って書き換える．
 (4.4)式と(4.7)の等価性を示した方法が，J. Rammerの修論を参考にしているらしい．すごい．
@@ -47,7 +47,7 @@ Kamenevあたりが細かく書いていた気がする．
 
 [計算(4.22)→(4.24)](https://github.com/serendipity3/NEGF/issues/4) #issue
 
-## 4.3 Analytic Continuation 解析接続
+## 4.3 Analytic Continuation; 解析接続
 
 (4.24)で形式的には解けているけど，経路上の積分そのままでは計算を行うとき困ってしまう．
 そこで実時間の積分に書き換えることを考える．
@@ -68,7 +68,7 @@ Here, in appending the sign < to the function B in the first term, we made use o
 
 まとめノートの(4.34)あたりの文章の流れが元と少し変わってしまった．
 
-# 5. Basic Quantum Kinetic Equations 基礎量子運動学的方程式
+# 5. Basic Quantum Kinetic Equations; 基礎量子運動学的方程式
 
 ## 5.1 Introductory Remarks 序論
 
@@ -78,7 +78,7 @@ Here, in appending the sign < to the function B in the first term, we made use o
 
 疑問：[なぜgreater/lesser成分を計算するの？](https://github.com/serendipity3/NEGF/issues/5) #issue
 
-## 5.2 The Kadanoff–Baym Formulation Kadanoff-Baym形式
+## 5.2 The Kadanoff–Baym Formulation; Kadanoff-Baym形式
 G = (G^R + G^A) / 2 とかを導入したりしたけどこれはどういう意味だろう？
 
 GKB方程式の大雑把な導出をまとめると，
@@ -87,10 +87,25 @@ GKB方程式の大雑把な導出をまとめると，
 3.スペクトル関数と自己エネルギーの虚部を導入する．
 という手順になる．
 
-## 5.3 Keldysh Formulation Keldysh形式
+## 5.3 Keldysh Formulation; Keldysh形式
 
 lesserに対するDyson方程式を逐次代入して書き換えただけ．
 すごくサラッと書かれている．
 それだけLangreth則が強力ということなのだろうか．
 
 ざっくり言うと「Kadanoff-Baym形式（＝微分方程式）＋ 境界条件 ＝ Keldysh形式」という関係．
+
+# 6 Boltzmann Limit; Boltzmann極限
+
+GBK方程式 → Boltzmann方程式を辿る．
+Wigner表示をして，勾配展開して，準粒子近似をすると出てくることを見る．
+
+半導体の物理では，Boltzmann方程式で解析することが少しも自明ではないことは注意しておくべき．
+
+## 6.1 Gradient Expansion; 勾配展開
+
+勾配展開のココロは，2点関数の座標系を「速い」変数と「遅い」変数に分けることにある．
+
+でも[なんで重心変数が遅い自由度，相対変数が速い自由度になるの？](https://github.com/non-equilibrium/NEGF/issues/6) #issue
+
+## 6.2 Quasiparticle Approximation; 準粒子近似
