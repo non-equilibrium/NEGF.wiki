@@ -110,3 +110,10 @@ Wigner表示をして，勾配展開して，準粒子近似をすると出て�
 でも[なんで重心変数が遅い自由度，相対変数が速い自由度になるの？](https://github.com/non-equilibrium/NEGF/issues/6) #issue
 
 ## 6.2 Quasiparticle Approximation; 準粒子近似
+
+あまりにサラッと書かれていて驚く…
+
+遅延自己エネルギーの虚部が微少量となると，スペクトル関数がdelta関数になることを準粒子近似と書いてある．
+スペクトルが十分にシャープだと粒子としての性質が見える．
+
+## 6.3 Recovery of the Boltzmann Equation; Boltzmann方程式の復元
