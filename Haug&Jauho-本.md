@@ -1,7 +1,7 @@
 主にPat II "Nonequilibrium Many-Body Theory"をまとめる．
 [日本物理学会誌の書評](https://doi.org/10.11316/butsuri1946.54.5.375_1)にある通り，非平衡Green関数法の導入部分はコンパクトにまとまっている分，あまり親切ではないように思う．
 
-まとめたもの：[PDF](https://github.com/serendipity3/NEGF/blob/master/Haug-Jauho.pdf)
+まとめたもの：[PDF](https://github.com/non-equilibrium/NEGF/blob/master/Haug-Jauho/Haug-Jauho.pdf)
 
 以下は感想兼疑問箇所洗い出し．
 
