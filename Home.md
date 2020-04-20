@@ -24,5 +24,6 @@ A. Kamenev, "Field Theory of Non-Equilibrium Systems" (Cambridge University Pres
 
 原書：L. P. Kadanoff and G. Baym, "Quantum Statistical Mechanics" (CRC Press, 1989)
 + [CRC Press](https://doi.org/10.1201/9780429493218)
+
 訳書：『量子統計力学』樺沢宇紀訳
 + [Amazon.co.jp](https://www.amazon.co.jp/量子統計力学-L-P-カダノフ/dp/4863450907)
